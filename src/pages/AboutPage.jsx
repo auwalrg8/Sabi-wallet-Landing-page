@@ -55,7 +55,7 @@ const AboutPage = () => (
         </h1>
         <p className="about-hero-subtitle">
           We&apos;re building Nigeria&apos;s first non-custodial Bitcoin + Lightning wallet designed
-          for everyday Nigerians — simple, familiar, and giving you true self-sovereignty over your money.
+          for everyday Nigerians: simple, familiar, and giving you true self-sovereignty over your money.
         </p>
       </div>
     </section>
@@ -68,7 +68,7 @@ const AboutPage = () => (
             <div className="mission-icon">🎯</div>
             <h3>Our Mission</h3>
             <p>
-              To give every Nigerian — from the streets of Kaduna to the markets of Lagos —
+              To give every Nigerian, from the streets of Kaduna to the markets of Lagos,
               access to sound money and true financial sovereignty through Bitcoin, without
               the complexity that scares people away.
             </p>
@@ -78,7 +78,7 @@ const AboutPage = () => (
             <h3>Our Vision</h3>
             <p>
               A Nigeria where 50 million people hold their own keys, send money instantly
-              across borders, and are protected from inflation — all from a wallet that
+              across borders, and are protected from inflation, all from a wallet that
               feels like the apps they already love.
             </p>
           </div>
@@ -134,12 +134,12 @@ const AboutPage = () => (
           </div>
           <div className="story-text">
             <p>
-              Sabi Wallet was born in Kaduna, Northern Nigeria — not in Lagos, not in Silicon Valley.
+              Sabi Wallet was born in Kaduna, Northern Nigeria, not in Lagos, not in Silicon Valley.
               We believe the North should lead Bitcoin adoption in Africa, and we&apos;re proving it.
             </p>
             <p>
               Our name &quot;Sabi&quot; comes from Nigerian Pidgin, meaning &quot;to know&quot; or &quot;to understand.&quot;
-              We want every Nigerian to <strong>sabi</strong> Bitcoin — to truly understand and own their money.
+              We want every Nigerian to <strong>sabi</strong> Bitcoin: to truly understand and own their money.
             </p>
             <p>
               We&apos;re building for the mama selling tomatoes in Kano market who needs to receive
