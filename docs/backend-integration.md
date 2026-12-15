@@ -31,7 +31,7 @@ To run against a real backend, set `VITE_ENABLE_API_MOCKS` to anything other tha
 
 ### Netlify functions (optional now)
 
-The repo now includes `netlify/functions/contact.js` and `netlify/functions/waitlist.js`, so deploying to Netlify automatically exposes `/api/contact` and `/api/waitlist`. They mirror the front-end contracts, perform basic validation, and log submissions—ideal for quick staging before wiring a real email or CRM integration.
+The repo now includes `netlify/functions/contact.js` and `netlify/functions/waitlist.js`, so deploying to Netlify automatically exposes `/api/contact` and `/api/waitlist`. They mirror the front-end contracts, perform basic validation, and log submissions, ideal for quick staging before wiring a real email or CRM integration.
 
 ## Implementing the real backend
 
