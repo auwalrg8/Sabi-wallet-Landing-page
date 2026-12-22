@@ -100,7 +100,7 @@ const SiteHeader = () => {
             </a>
             <div className="site-header__mobile-cta">
               <DownloadButton />
-              <p>Google Play and App Store coming soon.</p>
+              <p>Also on Zapstore. Google Play and App Store coming soon.</p>
             </div>
           </motion.nav>
         )}

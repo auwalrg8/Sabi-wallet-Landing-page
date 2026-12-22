@@ -1,5 +1,5 @@
-import { APK_DOWNLOAD_URL, APP_STORE, PLAY_STORE, DOWNLOAD_NOTE } from "../../config/site";
-import { IconAndroid, IconApple, IconPlay } from "../icons";
+import { APK_DOWNLOAD_URL, APP_STORE, PLAY_STORE, ZAPSTORE, DOWNLOAD_NOTE } from "../../config/site";
+import { IconAndroid, IconApple, IconBolt, IconPlay } from "../icons";
 import "./DownloadCta.css";
 
 export const DownloadButton = ({ size = "lg", label = "Download APK", className = "" }) => (
@@ -30,6 +30,7 @@ const StorePill = ({ icon, name, store }) =>
 
 export const StoreStatus = () => (
   <div className="store-status">
+    <StorePill icon={<IconBolt size={14} />} name="Zapstore" store={ZAPSTORE} />
     <StorePill icon={<IconPlay size={14} />} name="Google Play" store={PLAY_STORE} />
     <StorePill icon={<IconApple size={15} />} name="App Store" store={APP_STORE} />
   </div>

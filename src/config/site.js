@@ -8,7 +8,7 @@ export const LICENSE_URL = `${GITHUB_REPO}/blob/main/LICENSE`;
 
 export const PLAY_STORE = {
   available: false,
-  url: "https://play.google.com/store/apps/details?id=com.sabi.app",
+  url: "https://play.google.com/store/apps/details?id=com.sabiwallet.app",
 };
 
 export const APP_STORE = {
@@ -16,7 +16,12 @@ export const APP_STORE = {
   url: null,
 };
 
-export const DOWNLOAD_NOTE = "Available now as APK. Google Play and App Store coming soon.";
+export const ZAPSTORE = {
+  available: true,
+  url: "https://zapstore.dev/apps/com.sabiwallet.app",
+};
+
+export const DOWNLOAD_NOTE = "Available now as APK and on Zapstore. Google Play and App Store coming soon.";
 
 export const SOCIALS = [
   { name: "X", url: "https://x.com/SabiWallet" },
