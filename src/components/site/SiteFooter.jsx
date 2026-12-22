@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import logo from "../../../assets/images/sabi-wordmark-white.svg";
-import { APK_DOWNLOAD_URL, DOWNLOAD_NOTE, GITHUB_REPO, LICENSE_URL, SOCIALS } from "../../config/site";
+import { APK_DOWNLOAD_URL, ZAPSTORE, DOWNLOAD_NOTE, GITHUB_REPO, LICENSE_URL, SOCIALS } from "../../config/site";
 import "./SiteFooter.css";
 
 const SiteFooter = () => (
@@ -24,6 +24,9 @@ const SiteFooter = () => (
               <li><Link to={{ pathname: "/", hash: "#security" }}>Security</Link></li>
               <li><Link to={{ pathname: "/", hash: "#faq" }}>FAQ</Link></li>
               <li><a href={APK_DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">Download APK</a></li>
+              {ZAPSTORE.available && ZAPSTORE.url && (
+                <li><a href={ZAPSTORE.url} target="_blank" rel="noopener noreferrer">Get it on Zapstore</a></li>
+              )}
             </ul>
           </div>
           <div>
